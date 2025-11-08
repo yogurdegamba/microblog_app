@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - Microblog</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <!-- Perfil del usuario actual -->
+    <div class="profile-header">
+        <img class="profile-image" src="perfil-usuario.jpg" alt="Foto de perfil">
+        <div class="profile-info">
+            <h2>Nombre del Usuario</h2>
+            <p>@nombreusuario</p>
+            <p class="join-date">Se unió el 10 de diciembre de 2011</p>
+        </div>
+    </div>
+
+    <!-- Formulario para nuevos mensajes -->
+    <form class="new-message-form">
+        <textarea placeholder="¿Qué estás pensando?" required></textarea>
+        <button type="submit">Publicar</button>
+    </form>
+
+    <!-- Mensajes de usuarios seguidos -->
+    <div class="feed-title">
+        <h3>Mensajes recientes de personas que sigues</h3>
+    </div>
+
+    <div class="message-feed">
+        <!-- Mensaje 1 -->
+        <div class="message">
+            <div class="message-header">
+                <img src="usuario1.jpg" alt="Usuario 1" class="message-avatar">
+                <div class="message-user">
+                    <strong>Usuario 1</strong>
+                    <span>@usuario1 · 2h</span>
+                </div>
+            </div>
+            <div class="message-content">
+                <p>Este es un mensaje de ejemplo de alguien a quien sigues.</p>
+            </div>
+            <div class="message-actions">
+                <button class="reply-button">Responder</button>
+            </div>
+        </div>
+
+        <!-- Mensaje 2 -->
+        <div class="message">
+            <div class="message-header">
+                <img src="usuario2.jpg" alt="Usuario 2" class="message-avatar">
+                <div class="message-user">
+                    <strong>Usuario 2</strong>
+                    <span>@usuario2 · 5h</span>
+                </div>
+            </div>
+            <div class="message-content">
+                <p>Otro mensaje interesante de alguien en tu red.</p>
+            </div>
+            <div class="message-actions">
+                <button class="reply-button">Responder</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

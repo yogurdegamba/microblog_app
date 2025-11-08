@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Microblogging app</title>
+        <link rel="stylesheet" href="public/microblog.css">
+    </head>
+    <body>
+            <div class="text" th:text="${message.getText()}">
+                Text of the post
+            </div>
+            <div class="metadata">
+                <span class="author" th:text="${message.getUser().getName()}">Author's name</span>
+                <span class="date" th:text="${message.getTimestamp()}">Timestamp</span>
+            
+            </div>
+            <form class="response-form" th:action="@{/post}" method="post">
+                <input type="hidden" name="responseTo" th:value="${message.id}">
+                <textarea name="text" placeholder="Escribe tu respuesta..." required></textarea>
+                <button type="submit" >Responder</button>
+            </form>
+    </body>
+
+</html>

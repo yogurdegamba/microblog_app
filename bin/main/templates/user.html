@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="'Perfil de ' + ${user.name}">Perfil de usuario</title>
+    <link rel="stylesheet" href="/public/microblog.css">
+</head>
+<body>
+    <header>
+        <h1 th:text="${user.name}">Nombre del usuario</h1>
+        <p th:text="'Total de mensajes: ' + ${messageCount}"></p>
+        <a href="/">Volver al inicio</a>
+        <form th:if="${followButton.equals('follow')}"
+            th:action="@{/follow/{user_id}(user_id=${user.getId()})}" method="post">
+            <input type="submit" value="Follow">
+        </form>
+        <p>Seguidores: <span th:text="${user.getFollowers().size()}"></span></p>
+        <p>Seguidos: <span th:text="${user.getFollowing().size()}"></span></p>
+<form th:if="${followButton.equals('unfollow')}"
+    th:action="@{/unfollow/{user_id}(user_id=${user.getId()})}" method="post">
+    <input type="submit" value="Unfollow">
+</form>
+    </header>
+    
+    <section class="messages">
+        <div class="message" th:each="message : ${messages}">
+            <div class="text" th:text="${message.text}">Texto del mensaje</div>
+            <div class="metadata">
+                <span class="date" th:text="${message.timestamp}">Fecha</span>
+                <a th:href="@{/message/{id}(id=${message.id})}">Ver mensaje</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

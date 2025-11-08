@@ -1,0 +1,75 @@
+
+body{
+    background: rgb(46, 46, 65);
+}
+
+.image{
+    width: 10%;
+    height: 10%;
+    display: inline-block;
+    border-radius: 50%;
+}
+.datos{
+    display: inline-block;
+    color:rgb(229, 229, 229);
+}
+
+.datos a{
+    display: inline-block;
+    color:rgb(229, 229, 229);
+    text-decoration: none;
+}
+
+.profile{
+    margin: 40px;
+    display:block;
+}
+.new_message{
+    background-color: rgb(50, 56, 100);
+    padding: 20px;
+    display:flex;
+    flex-direction: column;
+    height: 100px;
+    width :1000px;
+    margin:40px;
+    border-radius: 20px;
+
+
+}
+.message{
+    background-color: rgb(50, 56, 100);
+    padding: 20px;
+    display:flex;
+    flex-direction: column;
+    height: 100px;
+    width :1000px;
+    margin:20px 20px 20px 40px;
+    border-radius: 20px;
+    color:rgb(229, 229, 229);
+}
+
+.new_message input[type="submit"], .message button{
+    margin:2% 0px 0px 0px;
+    background-color: rgb(76, 94, 183);
+    width: 8%;
+    border-radius: 15px;
+    border: 0px;
+    padding: 8px;
+    color: white;
+}
+
+.new_message input[type="submit"]:hover, .message button:hover{
+    cursor:pointer;
+    background-color: rgb(87, 108, 215);
+}
+
+.new_message input[type="text"]{
+    margin: 2% 0px 0px 0px;
+    margin:10px;
+    background-color: transparent;
+    border:0px;
+    height: 100%;
+    padding:8px;
+    color:white;
+}
+    
